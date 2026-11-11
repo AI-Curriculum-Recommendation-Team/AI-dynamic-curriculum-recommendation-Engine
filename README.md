@@ -2182,8 +2182,6 @@ The project is developed in versions — from a basic personalized curriculum en
 
 <div align="center">
 
-**Built with dedication as a Semester Mini Project**
-
 *Star this repo if you find it helpful!*
 
 </div>
